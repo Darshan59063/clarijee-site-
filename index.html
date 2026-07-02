@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<!--
+  ClariJEE.AI — demand-test landing page (STATIC, $0 hosting).
+  This file is a BROCHURE ONLY. No backend, no LLM, no API keys, no app code.
+  Copy THIS file (and your screenshot PNGs) into the PUBLIC `clarijee-site` repo.
+  NEVER put src/, prompts, corpus, or .env in that public repo. See LANDING_PAGE.md.
+
+  TODO before publishing:
+    1. Replace PAYMENT_LINK_HERE with your Razorpay/Stripe Payment Link (dashboard-generated; no code).
+    2. Replace WAITLIST_LINK_HERE with your Google Form / Tally link (fallback CTA).
+    3. Add solve1.png / solve2.png / solve3.png (real worked solutions; crop out any model/config).
+    4. (Optional) set the two prices below to whatever you actually test.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClariJEE.AI — Clarity, not just answers</title>
+  <meta name="description"
+        content="Step-by-step reasoning for JEE Main & Advanced maths. Understand the approach, clear your doubt on every problem — we check our work and flag uncertainty." />
+  <style>
+    :root {
+      --ink: #14213d; --muted: #5b6472; --accent: #1d4ed8; --accent-dark: #1e3a8a;
+      --bg: #f7f9fc; --card: #ffffff; --line: #e5e9f0; --good: #0f766e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--ink); background: var(--bg); line-height: 1.6;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+    header { text-align: center; padding: 64px 20px 40px; }
+    .logo { font-size: 15px; letter-spacing: 3px; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+    h1 { font-size: 40px; line-height: 1.15; margin: 14px 0 10px; }
+    .tagline { font-size: 20px; color: var(--muted); margin: 0 auto; max-width: 620px; }
+    .cta-row { margin: 32px 0 6px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 14px 28px; border-radius: 10px; font-size: 17px; font-weight: 600;
+      text-decoration: none; transition: transform .05s ease;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-secondary { background: #fff; color: var(--accent); border: 1.5px solid var(--accent); }
+    .fineprint { font-size: 13px; color: var(--muted); margin-top: 8px; }
+    section { padding: 34px 0; border-top: 1px solid var(--line); }
+    h2 { font-size: 26px; margin: 0 0 18px; }
+    .lead { font-size: 18px; color: var(--muted); }
+    .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+    .feature {
+      background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px;
+    }
+    .feature h3 { margin: 0 0 6px; font-size: 18px; }
+    .feature p { margin: 0; color: var(--muted); font-size: 15px; }
+    .shots { display: grid; gap: 20px; }
+    .shot {
+      background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden;
+    }
+    .shot img { width: 100%; display: block; background: #eef2f8; }
+    .shot .cap { padding: 12px 16px; font-size: 14px; color: var(--muted); }
+    .shot-placeholder {
+      display: flex; align-items: center; justify-content: center; min-height: 200px;
+      color: #9aa4b2; font-size: 14px; text-align: center; padding: 20px;
+    }
+    .tiers { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+    .tier {
+      background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 24px; text-align: center;
+    }
+    .tier.highlight { border-color: var(--accent); border-width: 2px; }
+    .tier .name { font-size: 15px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); }
+    .tier .price { font-size: 34px; font-weight: 800; margin: 8px 0 2px; }
+    .tier .unit { font-size: 14px; color: var(--muted); }
+    .tier ul { list-style: none; padding: 0; margin: 16px 0 0; text-align: left; font-size: 15px; }
+    .tier li { padding: 5px 0; }
+    .tier li::before { content: "✓ "; color: var(--good); font-weight: 700; }
+    .trust {
+      background: #eef4ff; border: 1px solid #d5e2ff; border-radius: 12px; padding: 18px 22px; font-size: 15px;
+    }
+    footer { text-align: center; padding: 40px 20px 60px; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <header>
+      <div class="logo">ClariJEE.AI</div>
+      <h1>Clarity, not just answers.</h1>
+      <p class="tagline">
+        Step-by-step reasoning for JEE Main &amp; Advanced <strong>maths</strong> — understand the
+        approach, see <em>why</em> each step follows, and clear your doubt on every problem.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://rzp.io/rzp/U7AzmIJH">Get early access</a>
+        <a class="btn btn-secondary" href="https://tally.so/r/VLd2Aa">Join the waitlist</a>
+      </div>
+      <p class="fineprint">Early-access pricing below · built by a JEE-focused engineer</p>
+    </header>
+
+    <section>
+      <h2>Not another "here's the answer" bot</h2>
+      <p class="lead">
+        Free chatbots hand you a number. ClariJEE.AI shows you the <strong>reasoning a top teacher
+        would work on paper</strong> — the hidden constraints, the traps, the strategy, and every step
+        in between — so you actually learn how to approach the next problem yourself.
+      </p>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>The approach, not just the result</h3>
+          <p>Every solution explains the strategy and the rationale for each step — how to think about it, not just what the answer is.</p>
+        </div>
+        <div class="feature">
+          <h3>Doubt-clearing on one problem</h3>
+          <p>Stuck on a specific question? Get the full worked reasoning that resolves exactly where you were confused.</p>
+        </div>
+        <div class="feature">
+          <h3>We check our work</h3>
+          <p>Solutions are independently re-derived and cross-checked; when something is uncertain, we say so instead of guessing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>See a real worked solution</h2>
+      <p class="lead">Actual output — full reasoning, worked step-by-step.</p>
+      <div class="shots">
+        <div class="shot">
+          <img src="solve1.png" alt="Worked JEE Advanced integral, verified" />
+          <div class="cap">A JEE Advanced definite integral — final answer verified, with a by-hand estimate.</div>
+        </div>
+        <div class="shot">
+          <img src="solve2.png" alt="Worked JEE Advanced polynomial-roots problem, verified" />
+          <div class="cap">Counting real roots of a nested cubic — verified, with the reasoning laid out.</div>
+        </div>
+        <div class="shot">
+          <img src="solve3.png" alt="Worked JEE Advanced limit problem, verified" />
+          <div class="cap">A limit as a Riemann sum — verified, with the approach explained step by step.</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Early-access pricing</h2>
+      <p class="lead">Pay only for solutions that actually help — a flagged/uncertain result never costs you a credit.</p>
+      <div class="tiers">
+        <div class="tier">
+          <div class="name">Starter</div>
+          <div class="price">₹149</div>
+          <div class="unit">10 worked solutions</div>
+          <ul>
+            <li>Full step-by-step reasoning</li>
+            <li>Strategy &amp; approach shown</li>
+            <li>Uncertain answers flagged, not guessed</li>
+          </ul>
+          <div class="cta-row" style="margin-top:20px;">
+            <a class="btn btn-secondary" href="https://rzp.io/rzp/jmB5WGJ">Choose Starter</a>
+          </div>
+        </div>
+        <div class="tier highlight">
+          <div class="name">Regular</div>
+          <div class="price">₹499</div>
+          <div class="unit">40 worked solutions</div>
+          <ul>
+            <li>Everything in Starter</li>
+            <li>Better value per solution</li>
+            <li>For steady daily practice</li>
+          </ul>
+          <div class="cta-row" style="margin-top:20px;">
+            <a class="btn btn-primary" href="https://rzp.io/rzp/U7AzmIJH">Choose Regular</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="trust">
+        <strong>How we talk about accuracy:</strong> ClariJEE.AI is an AI tool built to reason
+        carefully and check its own working. It is a study aid for understanding and doubt-clearing —
+        not a guarantee of a correct answer on every problem. When it isn't confident, it tells you.
+      </div>
+    </section>
+
+    <footer>
+      ClariJEE.AI · Clarity, not just answers · JEE Main &amp; Advanced mathematics<br />
+      Questions or feedback? <a href="https://tally.so/r/VLd2Aa">Reach out here.</a>
+    </footer>
+
+  </div>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "173b17bcd3a44c75a390e3ed4ddaa381"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
